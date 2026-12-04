@@ -1,0 +1,1 @@
+kuromi-gh102 compute
