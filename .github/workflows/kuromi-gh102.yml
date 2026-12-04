@@ -1,0 +1,44 @@
+name: kuromi-gh102
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: 'f2 | arm2'
+        required: true
+        type: string
+      nshards_active:
+        description: 'active shards (<= 20)'
+        required: true
+        type: number
+        default: 20
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pkg
+      - name: Build solver
+        if: ${{ matrix.shard < inputs.nshards_active }}
+        working-directory: pkg
+        run: gcc -O2 -march=native -o solverx round97-solverx.c -lm && ls -la solverx round55-lm.bin
+      - name: Run shard
+        if: ${{ matrix.shard < inputs.nshards_active }}
+        working-directory: pkg
+        run: python3 gh102-runner.py --payload ${{ inputs.payload }} --shard ${{ matrix.shard }} --nshards ${{ inputs.nshards_active }} --out out --workers 4
+      - name: Commit results
+        if: ${{ always() && matrix.shard < inputs.nshards_active }}
+        run: |
+          git config user.email "gh102@kuromi.local"
+          git config user.name "kuromi-gh102"
+          git checkout -B "res/${{ inputs.payload }}-s${{ matrix.shard }}"
+          git add -A pkg/out
+          git commit -m "results ${{ inputs.payload }} shard ${{ matrix.shard }}" || echo "nothing to commit"
+          git push origin "res/${{ inputs.payload }}-s${{ matrix.shard }}"

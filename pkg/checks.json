@@ -1,0 +1,2885 @@
+{
+ "streams_sha256": "cbcae731e5a884863adcb01056cc4cf554eb4f05b8ad1dd0f31c4e6dfae18be8",
+ "nulls": [
+  {
+   "name": "null000",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "376512",
+   "j": 31,
+   "delta": 1,
+   "cribpt": "TLHEOBERAATOSCREKITCNLNS"
+  },
+  {
+   "name": "null001",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "858740",
+   "j": 22,
+   "delta": 4,
+   "cribpt": "TLOBTCENLASARCEENTRHSIOK"
+  },
+  {
+   "name": "null002",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "678594",
+   "j": 70,
+   "delta": 6,
+   "cribpt": "KLCLAOEANBTSITOERRHETNCS"
+  },
+  {
+   "name": "null003",
+   "idx": null,
+   "cell": "V2 b10 L4",
+   "primer": "3966",
+   "j": 30,
+   "delta": 3,
+   "cribpt": "ENHNSLTCEOKILBATCAORETRS"
+  },
+  {
+   "name": "null004",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "646430",
+   "j": 74,
+   "delta": 3,
+   "cribpt": "NHNTOCAIETLBSKEAETRLOCSR"
+  },
+  {
+   "name": "null005",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "568907",
+   "j": 67,
+   "delta": 5,
+   "cribpt": "KRSCEITHEBLLNCRTTSOONEAA"
+  },
+  {
+   "name": "null006",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "784185",
+   "j": 71,
+   "delta": 6,
+   "cribpt": "OLNCTOEKAHTRBCSETRSAEINL"
+  },
+  {
+   "name": "null007",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "614526",
+   "j": 69,
+   "delta": 4,
+   "cribpt": "EOHLENTSSNTRACOTCBRAEKLI"
+  },
+  {
+   "name": "null008",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "150108",
+   "j": 32,
+   "delta": 5,
+   "cribpt": "CEETTLSKORCONRLSNHAEBIAT"
+  },
+  {
+   "name": "null009",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "586072",
+   "j": 70,
+   "delta": 9,
+   "cribpt": "IEBRARCTEOTSLKNCLOESANTH"
+  },
+  {
+   "name": "null010",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "302228",
+   "j": 64,
+   "delta": 5,
+   "cribpt": "OTOLNIACETKCRHRAELNSBSET"
+  },
+  {
+   "name": "null011",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "369647",
+   "j": 73,
+   "delta": 7,
+   "cribpt": "IOTSSLAETBRTECRANOKECHLN"
+  },
+  {
+   "name": "null012",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "942686",
+   "j": 27,
+   "delta": 2,
+   "cribpt": "OCHSRSETCAEKBNRENILLTAOT"
+  },
+  {
+   "name": "null013",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "319099",
+   "j": 26,
+   "delta": 8,
+   "cribpt": "OKCCLSTEBOHASLITENERANRT"
+  },
+  {
+   "name": "null014",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "947713",
+   "j": 32,
+   "delta": 4,
+   "cribpt": "HOACEOTNSNASLEITKERBTRCL"
+  },
+  {
+   "name": "null015",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "070437",
+   "j": 30,
+   "delta": 5,
+   "cribpt": "NNHEBKEAROSTCTOETLSLAIRC"
+  },
+  {
+   "name": "null016",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "047645",
+   "j": 64,
+   "delta": 6,
+   "cribpt": "NTSTSOEALCOIKAREHNLBTERC"
+  },
+  {
+   "name": "null017",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "371511",
+   "j": 31,
+   "delta": 5,
+   "cribpt": "CKLSRTERCOOTINNEAHESALTB"
+  },
+  {
+   "name": "null018",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "279598",
+   "j": 26,
+   "delta": 6,
+   "cribpt": "OEALHETITAECKNLTSSRBNROC"
+  },
+  {
+   "name": "null019",
+   "idx": null,
+   "cell": "V2 b10 L5",
+   "primer": "72683",
+   "j": 68,
+   "delta": 4,
+   "cribpt": "CSENCRALBERNIOEATKTSTLOH"
+  },
+  {
+   "name": "null020",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "70173",
+   "j": 67,
+   "delta": 7,
+   "cribpt": "LEARBITNOCOTKHRTLSNESCAE"
+  },
+  {
+   "name": "null021",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "531147",
+   "j": 73,
+   "delta": 4,
+   "cribpt": "AHIECTSLEEKTRLASNNRCOOTB"
+  },
+  {
+   "name": "null022",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "113359",
+   "j": 74,
+   "delta": 4,
+   "cribpt": "CLHSRTTKIEANERCTAOLBNSEO"
+  },
+  {
+   "name": "null023",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "357913",
+   "j": 68,
+   "delta": 9,
+   "cribpt": "KOOBEACARITLHENCRSLNTTES"
+  },
+  {
+   "name": "null024",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "562634",
+   "j": 22,
+   "delta": 8,
+   "cribpt": "TCSLNHTLBEONCAETORKAESIR"
+  },
+  {
+   "name": "null025",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "247435",
+   "j": 22,
+   "delta": 7,
+   "cribpt": "HSLITARSLEEOCCTRTKNNEAOB"
+  },
+  {
+   "name": "null026",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "126614",
+   "j": 65,
+   "delta": 4,
+   "cribpt": "AREOANTLSRCISKETLBCNEHOT"
+  },
+  {
+   "name": "null027",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "523391",
+   "j": 32,
+   "delta": 8,
+   "cribpt": "BOTLNRCSKHEANESCOTIREATL"
+  },
+  {
+   "name": "null028",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "397533",
+   "j": 27,
+   "delta": 1,
+   "cribpt": "AERHTRNSTTCOLESNKBACLIEO"
+  },
+  {
+   "name": "null029",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "797175",
+   "j": 64,
+   "delta": 1,
+   "cribpt": "SANEOCLETTKBARRLINHTSCOE"
+  },
+  {
+   "name": "null030",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "370805",
+   "j": 30,
+   "delta": 2,
+   "cribpt": "IEBRTCTLOKLESAOTNERCNSAH"
+  },
+  {
+   "name": "null031",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "581793",
+   "j": 30,
+   "delta": 1,
+   "cribpt": "LBORNLEASTCRHITECETOSKAN"
+  },
+  {
+   "name": "null032",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "751455",
+   "j": 23,
+   "delta": 1,
+   "cribpt": "TCCBAOEOTRLHTLNERSKAINSE"
+  },
+  {
+   "name": "null033",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "531147",
+   "j": 73,
+   "delta": 9,
+   "cribpt": "TNLLAECIROOBESKCEATRSNTH"
+  },
+  {
+   "name": "null034",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "985887",
+   "j": 69,
+   "delta": 9,
+   "cribpt": "SKANROCRTOITHBECAETLNESL"
+  },
+  {
+   "name": "null035",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "244614",
+   "j": 70,
+   "delta": 2,
+   "cribpt": "AEBSIKRCEOLCLTTRTAOHSENN"
+  },
+  {
+   "name": "null036",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "451119",
+   "j": 64,
+   "delta": 8,
+   "cribpt": "NBORLSCALAIHNKECTSOEETTR"
+  },
+  {
+   "name": "null037",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "369044",
+   "j": 27,
+   "delta": 5,
+   "cribpt": "EOHOKNETNCBISCSEATRALRLT"
+  },
+  {
+   "name": "null038",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "802898",
+   "j": 26,
+   "delta": 9,
+   "cribpt": "LEKNNTSOTCCABROSIAELTHER"
+  },
+  {
+   "name": "null039",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "430431",
+   "j": 74,
+   "delta": 5,
+   "cribpt": "TEOKRILNATBRCSTLONEACEHS"
+  },
+  {
+   "name": "null040",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "324032",
+   "j": 71,
+   "delta": 1,
+   "cribpt": "LOLNSNTEAECBHICTETAROSKR"
+  },
+  {
+   "name": "null041",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "838257",
+   "j": 65,
+   "delta": 3,
+   "cribpt": "TLRNSBECKOHEATRECLSNIOTA"
+  },
+  {
+   "name": "null042",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "916827",
+   "j": 32,
+   "delta": 5,
+   "cribpt": "ETISTCLAROEOSNNLBEHCTRKA"
+  },
+  {
+   "name": "null043",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "533037",
+   "j": 23,
+   "delta": 2,
+   "cribpt": "TECNEHAKRTEISTBAROLNCSLO"
+  },
+  {
+   "name": "null044",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "138114",
+   "j": 69,
+   "delta": 9,
+   "cribpt": "OHINECTELCBSAAOTLNTERRKS"
+  },
+  {
+   "name": "null045",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "737742",
+   "j": 69,
+   "delta": 6,
+   "cribpt": "RLOBIOENSEHCTATESCKRTALN"
+  },
+  {
+   "name": "null046",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "955011",
+   "j": 25,
+   "delta": 6,
+   "cribpt": "LRHTCENBTCRSEATNEKIOOSAL"
+  },
+  {
+   "name": "null047",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "40909",
+   "j": 73,
+   "delta": 9,
+   "cribpt": "NOTEARESNAOBCTKECTILRLSH"
+  },
+  {
+   "name": "null048",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "52654",
+   "j": 73,
+   "delta": 4,
+   "cribpt": "SSCTBETHRONALCNTEEKIROAL"
+  },
+  {
+   "name": "null049",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "429125",
+   "j": 30,
+   "delta": 5,
+   "cribpt": "ESLNTROTKTICNRCOBASAEHLE"
+  },
+  {
+   "name": "null050",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "991346",
+   "j": 31,
+   "delta": 4,
+   "cribpt": "HSLNOAESKTCBTCIELRENATOR"
+  },
+  {
+   "name": "null051",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "347223",
+   "j": 25,
+   "delta": 6,
+   "cribpt": "KBRSCNTAHECLONRTOSIETLAE"
+  },
+  {
+   "name": "null052",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "757111",
+   "j": 70,
+   "delta": 7,
+   "cribpt": "HNKLBORSOEAAITERCECTTLSN"
+  },
+  {
+   "name": "null053",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "38254",
+   "j": 71,
+   "delta": 1,
+   "cribpt": "ETTCKRONIAHSBCROLLTASNEE"
+  },
+  {
+   "name": "null054",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "430952",
+   "j": 68,
+   "delta": 7,
+   "cribpt": "LSHOTAEANNBILTOETKSRCERC"
+  },
+  {
+   "name": "null055",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "376186",
+   "j": 65,
+   "delta": 9,
+   "cribpt": "EREENLTITLAONKCTOARSCBHS"
+  },
+  {
+   "name": "null056",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "065296",
+   "j": 69,
+   "delta": 9,
+   "cribpt": "SANITHEBLSRAKCEETCOROLTN"
+  },
+  {
+   "name": "null057",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "383351",
+   "j": 72,
+   "delta": 6,
+   "cribpt": "BEAESRLKIOHONRNLCSAETTCT"
+  },
+  {
+   "name": "null058",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "080173",
+   "j": 71,
+   "delta": 9,
+   "cribpt": "ONCCRNEETIAKSAOELTRTBSHL"
+  },
+  {
+   "name": "null059",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "430233",
+   "j": 22,
+   "delta": 9,
+   "cribpt": "IENOCSRTONKACTARLLHEESTB"
+  },
+  {
+   "name": "null060",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "815312",
+   "j": 64,
+   "delta": 4,
+   "cribpt": "NNCHATEOIRKSCOEERBLLATTS"
+  },
+  {
+   "name": "null061",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "577599",
+   "j": 74,
+   "delta": 4,
+   "cribpt": "NLRLCTTSANAEICETHKOREOBS"
+  },
+  {
+   "name": "null062",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "130778",
+   "j": 30,
+   "delta": 4,
+   "cribpt": "TNARHOELSCKEAITETRLCNSBO"
+  },
+  {
+   "name": "null063",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "235701",
+   "j": 31,
+   "delta": 6,
+   "cribpt": "CTRKEHLNACTISOTLASNEREBO"
+  },
+  {
+   "name": "null064",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "945177",
+   "j": 65,
+   "delta": 3,
+   "cribpt": "SRTLEHANOLCCTIRAEOTKSBEN"
+  },
+  {
+   "name": "null065",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "276453",
+   "j": 27,
+   "delta": 3,
+   "cribpt": "HIEOAKTLNOBSRERTTALCCSNE"
+  },
+  {
+   "name": "null066",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "148014",
+   "j": 30,
+   "delta": 6,
+   "cribpt": "ETHLBEOAIKEANNCORSTCRLTS"
+  },
+  {
+   "name": "null067",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "309600",
+   "j": 27,
+   "delta": 3,
+   "cribpt": "LNTRSKTNILRBOAATHSECEECO"
+  },
+  {
+   "name": "null068",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "923951",
+   "j": 64,
+   "delta": 9,
+   "cribpt": "LOHERTEASCOTRLBETAKNNISC"
+  },
+  {
+   "name": "null069",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "734685",
+   "j": 23,
+   "delta": 4,
+   "cribpt": "KTEALNCBOERILHOCRSNETSAT"
+  },
+  {
+   "name": "null070",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "472237",
+   "j": 64,
+   "delta": 4,
+   "cribpt": "EOBLNACEITLTSAKCSONRRHTE"
+  },
+  {
+   "name": "null071",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "730601",
+   "j": 68,
+   "delta": 4,
+   "cribpt": "OTHACRLTEOCKAISLNTSBRNEE"
+  },
+  {
+   "name": "null072",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "747243",
+   "j": 69,
+   "delta": 3,
+   "cribpt": "OTKTOCSEBTIELCASRNHENRLA"
+  },
+  {
+   "name": "null073",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "209814",
+   "j": 67,
+   "delta": 9,
+   "cribpt": "ETRLCHAOENRNEOTASKLISTBC"
+  },
+  {
+   "name": "null074",
+   "idx": null,
+   "cell": "V2 b10 L4",
+   "primer": "5922",
+   "j": 67,
+   "delta": 3,
+   "cribpt": "ECCAHELAORNENBILSTSROKTT"
+  },
+  {
+   "name": "null075",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "54258",
+   "j": 67,
+   "delta": 5,
+   "cribpt": "TSILRHESNTOLOCAETCEAKRNB"
+  },
+  {
+   "name": "null076",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "358790",
+   "j": 72,
+   "delta": 2,
+   "cribpt": "ABLTLAEKSETOTRNENSICOHRC"
+  },
+  {
+   "name": "null077",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "070437",
+   "j": 68,
+   "delta": 8,
+   "cribpt": "EBCOTSNTOARLASENERTCILHK"
+  },
+  {
+   "name": "null078",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "894419",
+   "j": 65,
+   "delta": 8,
+   "cribpt": "RSKENITEAOHTNBOTLLRCEACS"
+  },
+  {
+   "name": "null079",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "796467",
+   "j": 22,
+   "delta": 1,
+   "cribpt": "KENOIOARRHETSCEALTLCTNSB"
+  },
+  {
+   "name": "null080",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "526656",
+   "j": 71,
+   "delta": 4,
+   "cribpt": "SNOTKETISEOLCLCTHAREABNR"
+  },
+  {
+   "name": "null081",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "522664",
+   "j": 30,
+   "delta": 1,
+   "cribpt": "AEROOHEBRAIKLTTENNSLCSCT"
+  },
+  {
+   "name": "null082",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "949245",
+   "j": 67,
+   "delta": 2,
+   "cribpt": "CKBLREETNOSNLCSETIARAOHT"
+  },
+  {
+   "name": "null083",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "489865",
+   "j": 71,
+   "delta": 5,
+   "cribpt": "ECONKSTNLEAALCTTIORERSBH"
+  },
+  {
+   "name": "null084",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "253717",
+   "j": 30,
+   "delta": 4,
+   "cribpt": "HLROTSTIRACALEETKSCNEBNO"
+  },
+  {
+   "name": "null085",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "568907",
+   "j": 30,
+   "delta": 8,
+   "cribpt": "AOLINHTKNEEECSOTBACTRRSL"
+  },
+  {
+   "name": "null086",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "417371",
+   "j": 70,
+   "delta": 9,
+   "cribpt": "SOCSNETRELCHNRTTLEIABOAK"
+  },
+  {
+   "name": "null087",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "340424",
+   "j": 68,
+   "delta": 9,
+   "cribpt": "CTLTACRTOEHBKSNREIOSNELA"
+  },
+  {
+   "name": "null088",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "773928",
+   "j": 26,
+   "delta": 9,
+   "cribpt": "LNACHETSTAOCIERTNOBLEKRS"
+  },
+  {
+   "name": "null089",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "451119",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "RNCIRTEAKBONCSEELSTOLHTA"
+  },
+  {
+   "name": "null090",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "558469",
+   "j": 27,
+   "delta": 2,
+   "cribpt": "TNCTOLALORTKRESANHICBSEE"
+  },
+  {
+   "name": "null091",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "727625",
+   "j": 70,
+   "delta": 8,
+   "cribpt": "RKTOHOECBLCRTAAESSETLINN"
+  },
+  {
+   "name": "null092",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "766290",
+   "j": 70,
+   "delta": 3,
+   "cribpt": "OISNCKLRRETONCSLHBAETATE"
+  },
+  {
+   "name": "null093",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "257174",
+   "j": 25,
+   "delta": 1,
+   "cribpt": "STRTACNEKRIBLAONLCOTEEHS"
+  },
+  {
+   "name": "null094",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "347223",
+   "j": 73,
+   "delta": 8,
+   "cribpt": "AITLSAERCLECSOHEBNTNRTKO"
+  },
+  {
+   "name": "null095",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "532269",
+   "j": 65,
+   "delta": 6,
+   "cribpt": "LNATOLEIOSKSRHTECERCATBN"
+  },
+  {
+   "name": "null096",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "947011",
+   "j": 69,
+   "delta": 5,
+   "cribpt": "STANETECRRSCHLNEOOLBTIKA"
+  },
+  {
+   "name": "null097",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "853175",
+   "j": 74,
+   "delta": 2,
+   "cribpt": "ATACITEORLOSCTBELSENNKHR"
+  },
+  {
+   "name": "null098",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "939217",
+   "j": 26,
+   "delta": 9,
+   "cribpt": "ETSTCOREATELABIRLOKSCHNN"
+  },
+  {
+   "name": "null099",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "791011",
+   "j": 23,
+   "delta": 3,
+   "cribpt": "BNTSCOEIARLOKNCEASHLTETR"
+  },
+  {
+   "name": "null100",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "873175",
+   "j": 25,
+   "delta": 4,
+   "cribpt": "TBTTSINROSEAKAENHROLELCC"
+  },
+  {
+   "name": "null101",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "30987",
+   "j": 26,
+   "delta": 1,
+   "cribpt": "KAIAHTECCOLREONETSLRSNBT"
+  },
+  {
+   "name": "null102",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "401636",
+   "j": 74,
+   "delta": 3,
+   "cribpt": "TENCTELACKNEIORLHARSTOBS"
+  },
+  {
+   "name": "null103",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "370409",
+   "j": 26,
+   "delta": 1,
+   "cribpt": "NCAIBTTOEAORLRKTSNELESHC"
+  },
+  {
+   "name": "null104",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "035795",
+   "j": 71,
+   "delta": 2,
+   "cribpt": "ENRHLTTBCKSSOOETRIAENLCA"
+  },
+  {
+   "name": "null105",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "359100",
+   "j": 26,
+   "delta": 7,
+   "cribpt": "LHLIEATENKRNSCTTOAORSBCE"
+  },
+  {
+   "name": "null106",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "739169",
+   "j": 64,
+   "delta": 8,
+   "cribpt": "TNTECAERTSLCBOLEHNIARSKO"
+  },
+  {
+   "name": "null107",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "188076",
+   "j": 73,
+   "delta": 3,
+   "cribpt": "ISEKRBCHSOEANRLCALOTENTT"
+  },
+  {
+   "name": "null108",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "975097",
+   "j": 31,
+   "delta": 4,
+   "cribpt": "TENCLEACSEOHNLOAKTRIRBTS"
+  },
+  {
+   "name": "null109",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "852778",
+   "j": 71,
+   "delta": 3,
+   "cribpt": "LACAIOERNRTSBTNELHOESCTK"
+  },
+  {
+   "name": "null110",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "429125",
+   "j": 23,
+   "delta": 5,
+   "cribpt": "ALRIHRSTOOBCNAESNKCEETTL"
+  },
+  {
+   "name": "null111",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "123088",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "ITCSSCLTKNOTHERLOENBAEAR"
+  },
+  {
+   "name": "null112",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "855979",
+   "j": 65,
+   "delta": 5,
+   "cribpt": "AEANNRLCHCEKOBSLOIRTTSET"
+  },
+  {
+   "name": "null113",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "087165",
+   "j": 26,
+   "delta": 4,
+   "cribpt": "ONLHKRANCELBOREATISTSCET"
+  },
+  {
+   "name": "null114",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "855979",
+   "j": 72,
+   "delta": 5,
+   "cribpt": "CESTTRLRONATBCHLNKEEIAOS"
+  },
+  {
+   "name": "null115",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "435527",
+   "j": 71,
+   "delta": 3,
+   "cribpt": "RSENLTOHCIBKARCOALETSETN"
+  },
+  {
+   "name": "null116",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "525625",
+   "j": 32,
+   "delta": 4,
+   "cribpt": "ATTOEOLISEBCTKNLSENRCRAH"
+  },
+  {
+   "name": "null117",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "599533",
+   "j": 22,
+   "delta": 7,
+   "cribpt": "TBOECNSEKARACNOSLRTTHLEI"
+  },
+  {
+   "name": "null118",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "389426",
+   "j": 69,
+   "delta": 4,
+   "cribpt": "KIEEOSRLNBTNETARAOCCTSLH"
+  },
+  {
+   "name": "null119",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "245681",
+   "j": 67,
+   "delta": 8,
+   "cribpt": "LCEEAHTNKNATROSTBILRECOS"
+  },
+  {
+   "name": "null120",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "123289",
+   "j": 68,
+   "delta": 2,
+   "cribpt": "RLRNOLAINTBOCESATHTEKSEC"
+  },
+  {
+   "name": "null121",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "10319",
+   "j": 23,
+   "delta": 9,
+   "cribpt": "NKEAECTIORHRSLATOCBNSTEL"
+  },
+  {
+   "name": "null122",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "94157",
+   "j": 23,
+   "delta": 1,
+   "cribpt": "TTOKSHLATIECSRBLEARNENOC"
+  },
+  {
+   "name": "null123",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "957300",
+   "j": 23,
+   "delta": 8,
+   "cribpt": "ETIKCLEBTRAAHNOETRSCLNSO"
+  },
+  {
+   "name": "null124",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "22856",
+   "j": 27,
+   "delta": 6,
+   "cribpt": "HCROLTETREOKLSTEACBNASIN"
+  },
+  {
+   "name": "null125",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "735751",
+   "j": 73,
+   "delta": 4,
+   "cribpt": "ECOIOASLELRTENNSRTKCTAHB"
+  },
+  {
+   "name": "null126",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "569824",
+   "j": 23,
+   "delta": 8,
+   "cribpt": "RLBHELTCCTSOASATEIEKNORN"
+  },
+  {
+   "name": "null127",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "741463",
+   "j": 26,
+   "delta": 4,
+   "cribpt": "RATCROEAHCKETLNELIBSOSNT"
+  },
+  {
+   "name": "null128",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "122244",
+   "j": 72,
+   "delta": 1,
+   "cribpt": "EKRANHTSSNLEILETOTORBCCA"
+  },
+  {
+   "name": "null129",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "062474",
+   "j": 71,
+   "delta": 3,
+   "cribpt": "ECTCSELSOKROIBALNTATERNH"
+  },
+  {
+   "name": "null130",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "713980",
+   "j": 73,
+   "delta": 7,
+   "cribpt": "NANRSLEBTCHSOLCEETKOTRAI"
+  },
+  {
+   "name": "null131",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "194283",
+   "j": 64,
+   "delta": 2,
+   "cribpt": "CKSOALTEIONTNERTABSHERLC"
+  },
+  {
+   "name": "null132",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "525625",
+   "j": 32,
+   "delta": 5,
+   "cribpt": "CLKNEIEBRSSTAHTETNRAOLOC"
+  },
+  {
+   "name": "null133",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "66953",
+   "j": 30,
+   "delta": 2,
+   "cribpt": "NLCEHKAOTSLNEICARSTBOTER"
+  },
+  {
+   "name": "null134",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "727625",
+   "j": 32,
+   "delta": 9,
+   "cribpt": "BTSIKLCNEOTEOSLCTRARNHEA"
+  },
+  {
+   "name": "null135",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "383485",
+   "j": 69,
+   "delta": 6,
+   "cribpt": "ELAKSICTLTNBENRCASOTORHE"
+  },
+  {
+   "name": "null136",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "568446",
+   "j": 27,
+   "delta": 6,
+   "cribpt": "ECKIAETAEBSNRNRTTSHLOCLO"
+  },
+  {
+   "name": "null137",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "447763",
+   "j": 68,
+   "delta": 1,
+   "cribpt": "EREITLCLASSHTKOCENTRABON"
+  },
+  {
+   "name": "null138",
+   "idx": null,
+   "cell": "V1 b8 L4",
+   "primer": "5561",
+   "j": 71,
+   "delta": 2,
+   "cribpt": "ONTTRSEINBAEARCECKOLTSHL"
+  },
+  {
+   "name": "null139",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "818479",
+   "j": 22,
+   "delta": 2,
+   "cribpt": "ASLNCTEOOCSTNBTELREHAKIR"
+  },
+  {
+   "name": "null140",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "176041",
+   "j": 26,
+   "delta": 2,
+   "cribpt": "RNANHLTSBROKOTSTAECIELCE"
+  },
+  {
+   "name": "null141",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "144189",
+   "j": 30,
+   "delta": 2,
+   "cribpt": "TRTEONCSOILKELECHNRTBASA"
+  },
+  {
+   "name": "null142",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "747245",
+   "j": 30,
+   "delta": 9,
+   "cribpt": "OATKTENHATRBLECNSCLSREIO"
+  },
+  {
+   "name": "null143",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "229345",
+   "j": 64,
+   "delta": 1,
+   "cribpt": "LOCBANSNORREALESTIHKCETT"
+  },
+  {
+   "name": "null144",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "225767",
+   "j": 30,
+   "delta": 9,
+   "cribpt": "NCROHAEOATTLCINESLEKSRTB"
+  },
+  {
+   "name": "null145",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "779093",
+   "j": 70,
+   "delta": 3,
+   "cribpt": "TTEEOTANSSCHRREALKNCLIBO"
+  },
+  {
+   "name": "null146",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "977386",
+   "j": 32,
+   "delta": 6,
+   "cribpt": "TETHNISKBAACTLOSORCLREEN"
+  },
+  {
+   "name": "null147",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "290293",
+   "j": 25,
+   "delta": 6,
+   "cribpt": "RNAKONLTCEBEHIRLSCOTESAT"
+  },
+  {
+   "name": "null148",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "375359",
+   "j": 26,
+   "delta": 6,
+   "cribpt": "OLNLORETKAACSTEESCINRBTH"
+  },
+  {
+   "name": "null149",
+   "idx": null,
+   "cell": "V2 b10 L4",
+   "primer": "5922",
+   "j": 26,
+   "delta": 7,
+   "cribpt": "SRKONLARETILSTEANCOCEHBT"
+  },
+  {
+   "name": "null150",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "383351",
+   "j": 32,
+   "delta": 5,
+   "cribpt": "SLERAOELNCTIHTREBTOSKNAC"
+  },
+  {
+   "name": "null151",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "389426",
+   "j": 73,
+   "delta": 1,
+   "cribpt": "NRKATAOTENHCLSROLCBETSEI"
+  },
+  {
+   "name": "null152",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "031335",
+   "j": 68,
+   "delta": 2,
+   "cribpt": "CTAEANTOOSHLEBRTKINCELSR"
+  },
+  {
+   "name": "null153",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "974930",
+   "j": 69,
+   "delta": 3,
+   "cribpt": "HTBTIENACTAOSRONLSKRLEEC"
+  },
+  {
+   "name": "null154",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "943482",
+   "j": 69,
+   "delta": 1,
+   "cribpt": "NCLCSATRRTOEISATHBKNEOEL"
+  },
+  {
+   "name": "null155",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "901239",
+   "j": 70,
+   "delta": 9,
+   "cribpt": "RCSSCKEORIOBNNLEATHATTLE"
+  },
+  {
+   "name": "null156",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "514423",
+   "j": 27,
+   "delta": 3,
+   "cribpt": "ENSASLTTREOOLINTCKRCEBHA"
+  },
+  {
+   "name": "null157",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "045295",
+   "j": 65,
+   "delta": 5,
+   "cribpt": "NEIRKSCBEOATLARCEHTNTOSL"
+  },
+  {
+   "name": "null158",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "594398",
+   "j": 73,
+   "delta": 5,
+   "cribpt": "AERLNKSOCERCBHOSITNEALTT"
+  },
+  {
+   "name": "null159",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "797988",
+   "j": 23,
+   "delta": 5,
+   "cribpt": "CNNRLTERBAKTOHSEITESOLAC"
+  },
+  {
+   "name": "null160",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "989485",
+   "j": 26,
+   "delta": 3,
+   "cribpt": "OTANHSECRETKNIOEBSLTCARL"
+  },
+  {
+   "name": "null161",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "001323",
+   "j": 23,
+   "delta": 7,
+   "cribpt": "AARLHCSLERBTCOTSNNITEKOE"
+  },
+  {
+   "name": "null162",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "747737",
+   "j": 23,
+   "delta": 3,
+   "cribpt": "TOCRNAEOITSTSRAEKLHNBELC"
+  },
+  {
+   "name": "null163",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "173033",
+   "j": 69,
+   "delta": 7,
+   "cribpt": "STKNIEEOOTHRTRBESLACNCAL"
+  },
+  {
+   "name": "null164",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "583011",
+   "j": 73,
+   "delta": 1,
+   "cribpt": "BTRIAONSHRTETLCNSLOACEEK"
+  },
+  {
+   "name": "null165",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "582214",
+   "j": 72,
+   "delta": 1,
+   "cribpt": "ENKCBLTOESLRNOETHTISACAR"
+  },
+  {
+   "name": "null166",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "287896",
+   "j": 27,
+   "delta": 6,
+   "cribpt": "IOHSCRLNTKTEOSRLAETAENCB"
+  },
+  {
+   "name": "null167",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "365669",
+   "j": 65,
+   "delta": 7,
+   "cribpt": "NTTSSOEBRTRKAEHEIOLACLNC"
+  },
+  {
+   "name": "null168",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "993833",
+   "j": 32,
+   "delta": 3,
+   "cribpt": "KTNSEROCRSCILALOEHNBATTE"
+  },
+  {
+   "name": "null169",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "515175",
+   "j": 30,
+   "delta": 7,
+   "cribpt": "RACLRTEKNCOTBHEESOLISNTA"
+  },
+  {
+   "name": "null170",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "863276",
+   "j": 70,
+   "delta": 9,
+   "cribpt": "ELRBCAELSNHIROSEONTTKCTA"
+  },
+  {
+   "name": "null171",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "829438",
+   "j": 67,
+   "delta": 6,
+   "cribpt": "BCHNTAECSOTNOTREKELLASRI"
+  },
+  {
+   "name": "null172",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "432516",
+   "j": 31,
+   "delta": 7,
+   "cribpt": "KLNCEBSONTCILATSETERAROH"
+  },
+  {
+   "name": "null173",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "534409",
+   "j": 74,
+   "delta": 9,
+   "cribpt": "ORTLRAENLAEKCHSENBITTCOS"
+  },
+  {
+   "name": "null174",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "252360",
+   "j": 74,
+   "delta": 9,
+   "cribpt": "TOOSETNRLSLITHANECBECKAR"
+  },
+  {
+   "name": "null175",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "772754",
+   "j": 73,
+   "delta": 1,
+   "cribpt": "KCTNOBLNHOTSRIALAESTREEC"
+  },
+  {
+   "name": "null176",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "873175",
+   "j": 23,
+   "delta": 3,
+   "cribpt": "NELLTRTCHSAERIETOKBASCON"
+  },
+  {
+   "name": "null177",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "533839",
+   "j": 65,
+   "delta": 8,
+   "cribpt": "LCSINATLROCABERTHNKTEESO"
+  },
+  {
+   "name": "null178",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "678114",
+   "j": 27,
+   "delta": 5,
+   "cribpt": "TSOCROEHKETIACSENNBLTLRA"
+  },
+  {
+   "name": "null179",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "504608",
+   "j": 73,
+   "delta": 8,
+   "cribpt": "OTLNRSCBLEEOITACAERKSTNH"
+  },
+  {
+   "name": "null180",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "515175",
+   "j": 27,
+   "delta": 9,
+   "cribpt": "HLCTLARBONESIASRKETCOETN"
+  },
+  {
+   "name": "null181",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "947268",
+   "j": 67,
+   "delta": 5,
+   "cribpt": "EEASNCTCRLIHRKSTLTOOBNAE"
+  },
+  {
+   "name": "null182",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "170629",
+   "j": 73,
+   "delta": 8,
+   "cribpt": "LINCKETACEEABHTTSLSROONR"
+  },
+  {
+   "name": "null183",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "022614",
+   "j": 71,
+   "delta": 7,
+   "cribpt": "AEKNEISRBARLCTTSCTHONEOL"
+  },
+  {
+   "name": "null184",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "085435",
+   "j": 64,
+   "delta": 3,
+   "cribpt": "NTAABITCERELNCSTHLKREOOS"
+  },
+  {
+   "name": "null185",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "730205",
+   "j": 67,
+   "delta": 3,
+   "cribpt": "LNKSECTTOHBAEEATOISRLNCR"
+  },
+  {
+   "name": "null186",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "603809",
+   "j": 25,
+   "delta": 6,
+   "cribpt": "ABTLNARSOETHILORECKTSENC"
+  },
+  {
+   "name": "null187",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "643816",
+   "j": 25,
+   "delta": 8,
+   "cribpt": "SSTCLKNIOABOLRTNAECTHERE"
+  },
+  {
+   "name": "null188",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "519473",
+   "j": 32,
+   "delta": 1,
+   "cribpt": "INTOKCEACSNASTOELLERTHBR"
+  },
+  {
+   "name": "null189",
+   "idx": null,
+   "cell": "V2 b10 L5",
+   "primer": "95022",
+   "j": 67,
+   "delta": 1,
+   "cribpt": "NSBLIAECTCLTSAREEHTNOORK"
+  },
+  {
+   "name": "null190",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "713980",
+   "j": 30,
+   "delta": 7,
+   "cribpt": "TTEAHRNOOLKRCILNBECEASTS"
+  },
+  {
+   "name": "null191",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "679561",
+   "j": 68,
+   "delta": 2,
+   "cribpt": "TERKRALBETNTAHOLONISCCES"
+  },
+  {
+   "name": "null192",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "114467",
+   "j": 70,
+   "delta": 1,
+   "cribpt": "HEOCNTSIREOTBETSALKNCRAL"
+  },
+  {
+   "name": "null193",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "980832",
+   "j": 65,
+   "delta": 8,
+   "cribpt": "CACHEOTRIRNESKBTESLLNTAO"
+  },
+  {
+   "name": "null194",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "781413",
+   "j": 74,
+   "delta": 5,
+   "cribpt": "STNCNLOEBCTRIAHOARKTELSE"
+  },
+  {
+   "name": "null195",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "308634",
+   "j": 68,
+   "delta": 4,
+   "cribpt": "BNIOSATERCECTAOTRKHNLELS"
+  },
+  {
+   "name": "null196",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "638354",
+   "j": 65,
+   "delta": 9,
+   "cribpt": "OTKLALERBTHNIRTESACNESCO"
+  },
+  {
+   "name": "null197",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "595935",
+   "j": 70,
+   "delta": 3,
+   "cribpt": "LCBSTORTNLAEIASRCHEONKTE"
+  },
+  {
+   "name": "null198",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "373365",
+   "j": 64,
+   "delta": 9,
+   "cribpt": "SNONLHEKEITCTSCEBLAATRRO"
+  },
+  {
+   "name": "null199",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "970394",
+   "j": 23,
+   "delta": 3,
+   "cribpt": "KAEILNSRHEBRTTESOTNOLACC"
+  },
+  {
+   "name": "null200",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "103359",
+   "j": 69,
+   "delta": 5,
+   "cribpt": "NRTCOBACEEHNOSTALRTKEISL"
+  },
+  {
+   "name": "null201",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "735751",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "OLTEBNSRLEORKCASIHACTETN"
+  },
+  {
+   "name": "null202",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "518803",
+   "j": 30,
+   "delta": 9,
+   "cribpt": "NKTARLOCAHCNBISOELESTRET"
+  },
+  {
+   "name": "null203",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "939985",
+   "j": 22,
+   "delta": 8,
+   "cribpt": "ESKOLCETOCTSABRENINRLHTA"
+  },
+  {
+   "name": "null204",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "940929",
+   "j": 26,
+   "delta": 2,
+   "cribpt": "ECISEBRNOTECTLLRKTAOASHN"
+  },
+  {
+   "name": "null205",
+   "idx": null,
+   "cell": "V2 b10 L4",
+   "primer": "5188",
+   "j": 27,
+   "delta": 8,
+   "cribpt": "ACSNATRLSCIOETOREHELTBKN"
+  },
+  {
+   "name": "null206",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "796714",
+   "j": 72,
+   "delta": 1,
+   "cribpt": "KTCNHRLIAEBTNOSLEASCROET"
+  },
+  {
+   "name": "null207",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "905066",
+   "j": 71,
+   "delta": 4,
+   "cribpt": "ENELOTASTLSHBCOAEKCRNITR"
+  },
+  {
+   "name": "null208",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "908678",
+   "j": 32,
+   "delta": 8,
+   "cribpt": "OLSTRNEIBTTNOEREKCHCASLA"
+  },
+  {
+   "name": "null209",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "300474",
+   "j": 30,
+   "delta": 3,
+   "cribpt": "SENCOHTONTASLICTRKLAERBE"
+  },
+  {
+   "name": "null210",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "863675",
+   "j": 73,
+   "delta": 2,
+   "cribpt": "ORSLTNACHEKRITTASNCEEBLO"
+  },
+  {
+   "name": "null211",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "247834",
+   "j": 67,
+   "delta": 7,
+   "cribpt": "TNAAEBRCHLSSLKTRNIETOECO"
+  },
+  {
+   "name": "null212",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "10319",
+   "j": 70,
+   "delta": 8,
+   "cribpt": "TERELTNABRSOKCTNSAELIOCH"
+  },
+  {
+   "name": "null213",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "112623",
+   "j": 64,
+   "delta": 8,
+   "cribpt": "ERORSHEITNABKCTECLSATOLN"
+  },
+  {
+   "name": "null214",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "991346",
+   "j": 22,
+   "delta": 8,
+   "cribpt": "CNIHSTLOERRABNTLESKOEACT"
+  },
+  {
+   "name": "null215",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "869896",
+   "j": 74,
+   "delta": 8,
+   "cribpt": "SOLETCNABCKARSTNOTEILHER"
+  },
+  {
+   "name": "null216",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "537415",
+   "j": 70,
+   "delta": 5,
+   "cribpt": "CKNAOTLSOEBRETALTINRHECS"
+  },
+  {
+   "name": "null217",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "930085",
+   "j": 23,
+   "delta": 7,
+   "cribpt": "LSENLOTOHTBANSITCRAEECKR"
+  },
+  {
+   "name": "null218",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "695358",
+   "j": 31,
+   "delta": 7,
+   "cribpt": "THSTSLACNTCBEOLAIOEREKNR"
+  },
+  {
+   "name": "null219",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "535125",
+   "j": 23,
+   "delta": 8,
+   "cribpt": "SCAOKLTNRTABROLTNICSEEEH"
+  },
+  {
+   "name": "null220",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "254819",
+   "j": 70,
+   "delta": 2,
+   "cribpt": "SKLNECEISCAOTLRERTATONHB"
+  },
+  {
+   "name": "null221",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "815549",
+   "j": 23,
+   "delta": 4,
+   "cribpt": "NTISLROSTRCBHENOEEKACATL"
+  },
+  {
+   "name": "null222",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "600658",
+   "j": 71,
+   "delta": 9,
+   "cribpt": "TENECSTAKLREILOTHSACRBNO"
+  },
+  {
+   "name": "null223",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "115767",
+   "j": 31,
+   "delta": 2,
+   "cribpt": "SCCHOIESTANLARKETTNLREBO"
+  },
+  {
+   "name": "null224",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "366224",
+   "j": 70,
+   "delta": 7,
+   "cribpt": "EIHBCOLNNRRATESLTCKTEASO"
+  },
+  {
+   "name": "null225",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "569428",
+   "j": 70,
+   "delta": 5,
+   "cribpt": "ETEBLSORIHRACNLOCKANTSET"
+  },
+  {
+   "name": "null226",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "014538",
+   "j": 32,
+   "delta": 4,
+   "cribpt": "ESKTTCLBNNRTEOHLIEASROCA"
+  },
+  {
+   "name": "null227",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "621947",
+   "j": 23,
+   "delta": 6,
+   "cribpt": "BACHONELSTTKEONESRICTALR"
+  },
+  {
+   "name": "null228",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "167424",
+   "j": 65,
+   "delta": 2,
+   "cribpt": "LEROOCTHNTNBALETKACSRIES"
+  },
+  {
+   "name": "null229",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "769753",
+   "j": 67,
+   "delta": 2,
+   "cribpt": "KEOAOHSBLRAEITTSTCNELRCN"
+  },
+  {
+   "name": "null230",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "455516",
+   "j": 69,
+   "delta": 4,
+   "cribpt": "RABLSEECLIHAKRNECNOOTTST"
+  },
+  {
+   "name": "null231",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "847878",
+   "j": 67,
+   "delta": 9,
+   "cribpt": "EIANALTCEEHBROTTCKOSNRLS"
+  },
+  {
+   "name": "null232",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "572429",
+   "j": 23,
+   "delta": 9,
+   "cribpt": "EIRSNLCHKOTOTTECALASEBNR"
+  },
+  {
+   "name": "null233",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "934980",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "ASECNTTRAESHLLOTNCIKRBEO"
+  },
+  {
+   "name": "null234",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "659991",
+   "j": 70,
+   "delta": 7,
+   "cribpt": "KRELETSHOTLBANCSCNAITOER"
+  },
+  {
+   "name": "null235",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "611745",
+   "j": 68,
+   "delta": 4,
+   "cribpt": "ERSELTNEAHCCSKONRBAILOTT"
+  },
+  {
+   "name": "null236",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "373365",
+   "j": 70,
+   "delta": 6,
+   "cribpt": "STIERLOLAHCTBKEOACNNERST"
+  },
+  {
+   "name": "null237",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "869697",
+   "j": 32,
+   "delta": 8,
+   "cribpt": "OACLSORTBTTLHEERAKNISNCE"
+  },
+  {
+   "name": "null238",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "241223",
+   "j": 31,
+   "delta": 9,
+   "cribpt": "HRATTNEOLALKSRSECTIBENCO"
+  },
+  {
+   "name": "null239",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "523648",
+   "j": 64,
+   "delta": 1,
+   "cribpt": "OETHNTAOCLBKLSNAESRRCIET"
+  },
+  {
+   "name": "null240",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "533037",
+   "j": 67,
+   "delta": 7,
+   "cribpt": "SKCSRBEECNTHTALEIROTANLO"
+  },
+  {
+   "name": "null241",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "624153",
+   "j": 68,
+   "delta": 3,
+   "cribpt": "LACIRATBOEHSRCSTELNTOENK"
+  },
+  {
+   "name": "null242",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "073990",
+   "j": 74,
+   "delta": 7,
+   "cribpt": "CEABHLEOSAICRKSEOTNTTNRL"
+  },
+  {
+   "name": "null243",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "855979",
+   "j": 70,
+   "delta": 7,
+   "cribpt": "ASHBLCTSCEEEROOTTRIKNNAL"
+  },
+  {
+   "name": "null244",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "365669",
+   "j": 32,
+   "delta": 4,
+   "cribpt": "CEHATENCIRRLSSANOBTTEKLO"
+  },
+  {
+   "name": "null245",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "383757",
+   "j": 30,
+   "delta": 3,
+   "cribpt": "AOTLNBEOIRHENTSETCLRCSAK"
+  },
+  {
+   "name": "null246",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "56852",
+   "j": 30,
+   "delta": 1,
+   "cribpt": "NSBOAOTCIRAKHNRTEELTSELC"
+  },
+  {
+   "name": "null247",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "251103",
+   "j": 30,
+   "delta": 8,
+   "cribpt": "CNRKAOENBSHLTEAETCTRLSOI"
+  },
+  {
+   "name": "null248",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "489865",
+   "j": 64,
+   "delta": 7,
+   "cribpt": "HSNLLSERNTEATAIECRCOTKBO"
+  },
+  {
+   "name": "null249",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "894952",
+   "j": 71,
+   "delta": 9,
+   "cribpt": "LNSBSRTNTEHAICOTKORCLEEA"
+  },
+  {
+   "name": "null250",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "368672",
+   "j": 32,
+   "delta": 6,
+   "cribpt": "NTNOLECOTETKSBECRLSARIAH"
+  },
+  {
+   "name": "null251",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "791773",
+   "j": 72,
+   "delta": 8,
+   "cribpt": "SHCNBRTRTCOIOKETLSENEALA"
+  },
+  {
+   "name": "null252",
+   "idx": null,
+   "cell": "V1 b10 L5",
+   "primer": "30690",
+   "j": 74,
+   "delta": 6,
+   "cribpt": "TABECAOSHTITKESOLLCNERRN"
+  },
+  {
+   "name": "null253",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "916827",
+   "j": 32,
+   "delta": 1,
+   "cribpt": "OLELHCRKCNTNOSTRETAASEBI"
+  },
+  {
+   "name": "null254",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "982478",
+   "j": 69,
+   "delta": 2,
+   "cribpt": "ARNHTKTBERCANILTELESCOSO"
+  },
+  {
+   "name": "null255",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "796467",
+   "j": 74,
+   "delta": 9,
+   "cribpt": "TELNREACIOCHTTEASBSRNLOK"
+  },
+  {
+   "name": "null256",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "988890",
+   "j": 72,
+   "delta": 1,
+   "cribpt": "EATHEAOBIESKTSRORCLLTCNN"
+  },
+  {
+   "name": "null257",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "125445",
+   "j": 25,
+   "delta": 3,
+   "cribpt": "NKHCERTEORTSLASTAICNEOBL"
+  },
+  {
+   "name": "null258",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "511577",
+   "j": 70,
+   "delta": 6,
+   "cribpt": "ROECAOSTCLNRKALSTNEETHBI"
+  },
+  {
+   "name": "null259",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "987821",
+   "j": 69,
+   "delta": 5,
+   "cribpt": "STNLKEEAONITHSRECBLRCATO"
+  },
+  {
+   "name": "null260",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "015935",
+   "j": 71,
+   "delta": 5,
+   "cribpt": "ERNAIOTTNHELRSCTLOCAESKB"
+  },
+  {
+   "name": "null261",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "327893",
+   "j": 74,
+   "delta": 9,
+   "cribpt": "ASKRCEONTNAICESOERLTTHLB"
+  },
+  {
+   "name": "null262",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "781413",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "AOIRSLTNHSKOTEATCNBCRLEE"
+  },
+  {
+   "name": "null263",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "802898",
+   "j": 70,
+   "delta": 3,
+   "cribpt": "LLKASTTIEESEACRTOHORNCNB"
+  },
+  {
+   "name": "null264",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "742636",
+   "j": 74,
+   "delta": 4,
+   "cribpt": "KTHOCTSABEIECNLSEAOTRNLR"
+  },
+  {
+   "name": "null265",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "453007",
+   "j": 25,
+   "delta": 5,
+   "cribpt": "ECBARSLNREOOSENLCTKTITAH"
+  },
+  {
+   "name": "null266",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "982478",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "RELENTCHEIONKTRCOBALSSTA"
+  },
+  {
+   "name": "null267",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "554287",
+   "j": 71,
+   "delta": 6,
+   "cribpt": "LNHKOSEATOLSEATEBTCCRINR"
+  },
+  {
+   "name": "null268",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "744470",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "CKLHRLESICTEBRAEOOASTTNN"
+  },
+  {
+   "name": "null269",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "730601",
+   "j": 65,
+   "delta": 6,
+   "cribpt": "OTNKICRSANCSBEORHLEETATL"
+  },
+  {
+   "name": "null270",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "493536",
+   "j": 22,
+   "delta": 7,
+   "cribpt": "LEORNKETCOHTIASECLSBATNR"
+  },
+  {
+   "name": "null271",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "946341",
+   "j": 32,
+   "delta": 6,
+   "cribpt": "OLSTNRETRTBCAKLEEOISHACN"
+  },
+  {
+   "name": "null272",
+   "idx": null,
+   "cell": "V2 b10 L4",
+   "primer": "5188",
+   "j": 68,
+   "delta": 9,
+   "cribpt": "TARKRCNHSATTEOENECLLSIOB"
+  },
+  {
+   "name": "null273",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "174405",
+   "j": 71,
+   "delta": 5,
+   "cribpt": "ERNATNLCHSTKOEELTSROICAB"
+  },
+  {
+   "name": "null274",
+   "idx": null,
+   "cell": "V2 b10 L5",
+   "primer": "98461",
+   "j": 67,
+   "delta": 9,
+   "cribpt": "TILNTBEHCSNKCAOEERTSLAOR"
+  },
+  {
+   "name": "null275",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "057553",
+   "j": 64,
+   "delta": 1,
+   "cribpt": "RSENASOBTNLRTLAOKEICTECH"
+  },
+  {
+   "name": "null276",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "539904",
+   "j": 74,
+   "delta": 8,
+   "cribpt": "ALTLOHCNTEBKTEACEISORRSN"
+  },
+  {
+   "name": "null277",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "327893",
+   "j": 74,
+   "delta": 1,
+   "cribpt": "HTESRNEAILCTRBAETLCKONOS"
+  },
+  {
+   "name": "null278",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "912843",
+   "j": 68,
+   "delta": 3,
+   "cribpt": "BTRKNOTSCLREIOSTNLCAAEHE"
+  },
+  {
+   "name": "null279",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "574348",
+   "j": 70,
+   "delta": 9,
+   "cribpt": "OALETETEINANLCSTSRKRHBOC"
+  },
+  {
+   "name": "null280",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "343625",
+   "j": 32,
+   "delta": 9,
+   "cribpt": "STBLCTEAIASKONTERREHNOCL"
+  },
+  {
+   "name": "null281",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "370805",
+   "j": 73,
+   "delta": 7,
+   "cribpt": "RANCENSHOTBARIKSTTOECLLE"
+  },
+  {
+   "name": "null282",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "149061",
+   "j": 32,
+   "delta": 1,
+   "cribpt": "KNLRRAESTTHTCNOEOABSLICE"
+  },
+  {
+   "name": "null283",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "777259",
+   "j": 30,
+   "delta": 2,
+   "cribpt": "RNOSINTAREBTESATOEHCKLLC"
+  },
+  {
+   "name": "null284",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "670322",
+   "j": 71,
+   "delta": 1,
+   "cribpt": "EENRNHTIABOALTCTKESCLROS"
+  },
+  {
+   "name": "null285",
+   "idx": null,
+   "cell": "V1 b8 L6",
+   "primer": "545641",
+   "j": 23,
+   "delta": 1,
+   "cribpt": "ORICCHALSKBESTTAEROETNLN"
+  },
+  {
+   "name": "null286",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "383295",
+   "j": 32,
+   "delta": 3,
+   "cribpt": "CORRTHAILNSEOBEAKCNTETSL"
+  },
+  {
+   "name": "null287",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "670477",
+   "j": 64,
+   "delta": 3,
+   "cribpt": "SNCESCAIRKOHETBALNERTLOT"
+  },
+  {
+   "name": "null288",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "564923",
+   "j": 64,
+   "delta": 2,
+   "cribpt": "BCNATOTEHILSCSETRERLKNAO"
+  },
+  {
+   "name": "null289",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "309759",
+   "j": 32,
+   "delta": 8,
+   "cribpt": "LECLTESOATNAIROSEBTKCHNR"
+  },
+  {
+   "name": "null290",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "150108",
+   "j": 65,
+   "delta": 6,
+   "cribpt": "SEBERHNLOLASIKRNOTCCATTE"
+  },
+  {
+   "name": "null291",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "119764",
+   "j": 26,
+   "delta": 1,
+   "cribpt": "RTILONEAENTSKLAESHTRCBCO"
+  },
+  {
+   "name": "null292",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "533037",
+   "j": 25,
+   "delta": 9,
+   "cribpt": "RSNALEEHSAIKNBTEOTLRCOCT"
+  },
+  {
+   "name": "null293",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "875309",
+   "j": 26,
+   "delta": 9,
+   "cribpt": "SOTBKNLOEHTANIRLSERECATC"
+  },
+  {
+   "name": "null294",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "772310",
+   "j": 31,
+   "delta": 7,
+   "cribpt": "LERSSCNKLORTHAENBTCTAOEI"
+  },
+  {
+   "name": "null295",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "785871",
+   "j": 73,
+   "delta": 2,
+   "cribpt": "ESLIBTRHEOTCTOKRLNAAECSN"
+  },
+  {
+   "name": "null296",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "513308",
+   "j": 73,
+   "delta": 3,
+   "cribpt": "CBARORESLLINTTTEAOCHNKSE"
+  },
+  {
+   "name": "null297",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "380343",
+   "j": 64,
+   "delta": 9,
+   "cribpt": "TNECRBOLRTIAEHAOTNCESSLK"
+  },
+  {
+   "name": "null298",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "325239",
+   "j": 70,
+   "delta": 3,
+   "cribpt": "SLTIANREATKHNLERTBOOSCCE"
+  },
+  {
+   "name": "null299",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "987022",
+   "j": 73,
+   "delta": 5,
+   "cribpt": "NSCTSBTOHRREIOCTEKNELLAA"
+  },
+  {
+   "name": "null300",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "380343",
+   "j": 72,
+   "delta": 5,
+   "cribpt": "OSBOLSAHLKICTNEACETRTREN"
+  },
+  {
+   "name": "null301",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "396401",
+   "j": 73,
+   "delta": 3,
+   "cribpt": "BSEERITOSNNAKTCTAHOLLREC"
+  },
+  {
+   "name": "null302",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "365619",
+   "j": 22,
+   "delta": 9,
+   "cribpt": "NEENAOLCSRTCTKALHEOTRBSI"
+  },
+  {
+   "name": "null303",
+   "idx": null,
+   "cell": "V2 b8 L6",
+   "primer": "302652",
+   "j": 70,
+   "delta": 3,
+   "cribpt": "SNHTCLEIBAOLERTENTOSACKR"
+  },
+  {
+   "name": "null304",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "413103",
+   "j": 26,
+   "delta": 6,
+   "cribpt": "RNCELKEATSHOLBTENSARCOIT"
+  },
+  {
+   "name": "null305",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "170629",
+   "j": 72,
+   "delta": 9,
+   "cribpt": "RCAIOSEBTOLTCNREAENTLKHS"
+  },
+  {
+   "name": "null306",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "875309",
+   "j": 31,
+   "delta": 4,
+   "cribpt": "STNLSRECKTHCBOAETLIRAONE"
+  },
+  {
+   "name": "null307",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "487478",
+   "j": 72,
+   "delta": 3,
+   "cribpt": "HCSTLKANNTLBEEEARSOOTCRI"
+  },
+  {
+   "name": "null308",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "721684",
+   "j": 64,
+   "delta": 1,
+   "cribpt": "CNLATERBETHNOICRLEKOSAST"
+  },
+  {
+   "name": "null309",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "478778",
+   "j": 32,
+   "delta": 6,
+   "cribpt": "HIKRCLECNOABSTRELSATETNO"
+  },
+  {
+   "name": "null310",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "959897",
+   "j": 69,
+   "delta": 2,
+   "cribpt": "LOIBERCLSRKTNOTCAAEENTHS"
+  },
+  {
+   "name": "null311",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "757365",
+   "j": 23,
+   "delta": 4,
+   "cribpt": "IOABENRKCLSTSOERTCNHATEL"
+  },
+  {
+   "name": "null312",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "103359",
+   "j": 65,
+   "delta": 1,
+   "cribpt": "STENHTLOSOKRAACLIECETBRN"
+  },
+  {
+   "name": "null313",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "256728",
+   "j": 70,
+   "delta": 5,
+   "cribpt": "INBCOSEETLNCAARETTSLOKHR"
+  },
+  {
+   "name": "null314",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "313122",
+   "j": 72,
+   "delta": 3,
+   "cribpt": "LAIRETTNOLHCAERTKBNSEOCS"
+  },
+  {
+   "name": "null315",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "710996",
+   "j": 31,
+   "delta": 1,
+   "cribpt": "EASCITOLBTNSLETONHEARRCK"
+  },
+  {
+   "name": "null316",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "372847",
+   "j": 26,
+   "delta": 3,
+   "cribpt": "KOLEHTTSAOEABNETRCNISCRL"
+  },
+  {
+   "name": "null317",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "865416",
+   "j": 27,
+   "delta": 9,
+   "cribpt": "SAOCIHTSBELRNNOTELATECKR"
+  },
+  {
+   "name": "null318",
+   "idx": null,
+   "cell": "V2 b10 L6",
+   "primer": "586090",
+   "j": 30,
+   "delta": 7,
+   "cribpt": "IARTAKTBSLROEHCTNSEONECL"
+  },
+  {
+   "name": "null319",
+   "idx": null,
+   "cell": "V1 b10 L6",
+   "primer": "085435",
+   "j": 72,
+   "delta": 1,
+   "cribpt": "NAESRHOICTLNCASOLKRTEBTE"
+  }
+ ]
+}
